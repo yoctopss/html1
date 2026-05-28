@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flora</title>
+
+<style>
+:root {
+  --beige: #f6efe7;
+  --light: #fffaf5;
+  --accent: #c8a97e;
+  --text: #4b4035;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  background: var(--light);
+  color: var(--text);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 40px;
+  background: var(--beige);
+}
+
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: var(--text);
+}
+
+.hero {
+  text-align: center;
+  padding: 90px 20px;
+  background: linear-gradient(rgba(246,239,231,0.9), rgba(246,239,231,0.9));
+}
+
+.hero h1 {
+  font-size: 34px;
+  margin-bottom: 20px;
+}
+
+.btn {
+  padding: 12px 25px;
+  background: var(--accent);
+  border: none;
+  pointer-events: none;
+  opacity: 0.7;
+}
+
+.products {
+  padding: 60px 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.card {
+  background: var(--beige);
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.info {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+footer {
+  background: var(--beige);
+  text-align: center;
+  padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <strong>Flora</strong>
+  <nav>
+    <a href="#">Каталог</a>
+    <a href="#">О нас</a>
+    <a href="#">Контакты</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Эстетика природы в деталях</h1>
+  <button class="btn">Смотреть</button>
+</section>
+
+<section class="products">
+  <article class="card">
+    <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?q=80">
+    <h3>Букет «Нежность»</h3>
+    <p>Лёгкий и утончённый цветочный букет</p>
+    <button class="btn">Подробнее</button>
+  </article>
+
+  <article class="card">
+    <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?q=80">
+    <h3>Композиция «Сад»</h3>
+    <p>Натуральный декор для дома</p>
+    <button class="btn">Подробнее</button>
+  </article>
+
+  <article class="card">
+    <img src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?q=80">
+    <h3>Мини-террариум</h3>
+    <p>Живой элемент интерьера</p>
+    <button class="btn">Подробнее</button>
+  </article>
+</section>
+
+<section class="info">
+  <p>Мы создаём уютные композиции, вдохновлённые природой.</p>
+</section>
+
+<footer>
+  <p>© Flora</p>
+</footer>
+
+</body>
+</html>
